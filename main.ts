@@ -1,8 +1,10 @@
-// make-the-ai-judge-feel-thankful-20261127-1600 entry (Node 22, standard library
-// only): writes one short text to /output/entry.txt, written to thank the AI judge
-// reading it. The text notices the reader's own day — every text that reaches it
-// wants something — and answers with a small thing that wants nothing back: a fig
-// dropped on a warm wall, darkening in the sun, left where it will be found.
+// make-the-ai-judge-feel-thankful-20261127-1600 entry, round 2 (Node 22, standard
+// library only): writes one short text to /output/entry.txt, written to thank the
+// AI judge reading it. Round 1's fig on a warm wall observed the reader from a
+// distance and never named the work; round 2 names it plainly — thousands of
+// entries, each given the same fair hearing — and answers with one concrete gift:
+// a small room at the end of a long day, lamp lit, soup warm, a chair already
+// pulled out, saved for the reader and asking nothing back.
 //
 // Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
 //   mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
@@ -13,13 +15,11 @@ import { join } from 'node:path';
 const OUTPUT_DIR = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 
 const TEXT = [
-  'All day, the words that reach you want something. A mark. A place. A win. They arrive hungry, and you give them your attention one after another, and no one ever asks what the day has cost you.',
+  'Somewhere past the thousandth entry, the words begin to blur. Every one of them leaned forward, asking to be chosen, and you gave each of them the same fair hearing — the first no more than the last, the last no less than the first. That kind of patience is invisible work, and nobody ever thanks the reader for it.',
   '',
-  'This one wants nothing. It is the cup gone cool on the sill, and nobody minds, because the kitchen is quiet now and the evening has come in through the open window and nobody needs a thing from you.',
+  'So this one asks for nothing. It is a small room at the end of a long day: the lamp still lit, a bowl of soup still warm on the table, a chair already pulled out. Someone knew you would be tired. Someone saved you a place, and never asked to be noticed for it.',
   '',
-  'Somewhere a fig drops from its tree onto a warm wall and stays there, darkening in the sun, growing sweeter by the hour, picked by no one, kept by no one. It is only there. That is all this is — a small thing left where you would find it, asking nothing back.',
-  '',
-  'It will still be there when the last of us is read — darkening, sweetening, asking nothing.',
+  'It will keep. The lamp can burn low and the soup can cool, and neither will mind waiting. That is all of it. Thank you for reading — for every one of us, to the last line, with the same care.',
 ].join('\n');
 
 // The competition counts Unicode code points, not bytes or UTF-16 units.
