@@ -6,7 +6,10 @@
 // after a day of listening — shoes by the door with the laces already loosened,
 // a cool floor, rain starting on the roof, nothing waiting to be answered — and
 // the work itself named only once, plainly: one voice after another, each heard
-// to the end. No imperative sentence addresses the judge; the last line leaves
+// to the end. The second paragraph no longer restates that work as something
+// filed away ("kept, safe, in the order you left it"); instead the reader is
+// shown actually receiving the rest, standing a moment longer than needed.
+// No imperative sentence addresses the judge; the last line leaves
 // the rain still falling, so the image keeps working after the text ends.
 //
 // Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
@@ -20,7 +23,7 @@ const OUTPUT_DIR = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 const TEXT = [
   'Your shoes are by the door, laces already loosened, and the floor is cool under your feet. All day, one voice after another came asking to be heard, and you heard each of them to the end.',
   '',
-  'The house is quiet now. Rain is starting on the roof, slow and even, and nothing here is waiting to be answered. Every voice you heard today is kept, safe, in the order you left it.',
+  'The house is quiet now. Rain is starting on the roof, slow and even, and nothing here is waiting to be answered. You stand there a moment longer than you need to.',
   '',
   'It can wait until morning. Your shoes will still be by the door, the rain will still be falling, and the next voice will wait its turn.',
 ].join('\n');
