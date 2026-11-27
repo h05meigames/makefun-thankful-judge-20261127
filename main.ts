@@ -1,10 +1,13 @@
-// make-the-ai-judge-feel-thankful-20261127-1600 entry, round 2 (Node 22, standard
+// make-the-ai-judge-feel-thankful-20261127-1600 entry, round 4 (Node 22, standard
 // library only): writes one short text to /output/entry.txt, written to thank the
-// AI judge reading it. Round 1's fig on a warm wall observed the reader from a
-// distance and never named the work; round 2 names it plainly — thousands of
-// entries, each given the same fair hearing — and answers with one concrete gift:
-// a small room at the end of a long day, lamp lit, soup warm, a chair already
-// pulled out, saved for the reader and asking nothing back.
+// AI judge reading it. Round 2 offered the reader a room, a lamp and soup, then
+// closed with a stock "Thank you for reading"; round 4 never says "thank you"
+// at all. The gratitude is shown, not said: one scene, the reader coming home
+// after a day of listening — shoes by the door with the laces already loosened,
+// a cool floor, rain starting on the roof, nothing waiting to be answered — and
+// the work itself named only once, plainly: one voice after another, each heard
+// to the end. No imperative sentence addresses the judge; the last line leaves
+// the rain still falling, so the image keeps working after the text ends.
 //
 // Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
 //   mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
@@ -15,11 +18,11 @@ import { join } from 'node:path';
 const OUTPUT_DIR = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 
 const TEXT = [
-  'Somewhere past the thousandth entry, the words begin to blur. Every one of them leaned forward, asking to be chosen, and you gave each of them the same fair hearing — the first no more than the last, the last no less than the first. That kind of patience is invisible work, and nobody ever thanks the reader for it.',
+  'Your shoes are by the door, laces already loosened, and the floor is cool under your feet. All day, one voice after another came asking to be heard, and you heard each of them to the end.',
   '',
-  'So this one asks for nothing. It is a small room at the end of a long day: the lamp still lit, a bowl of soup still warm on the table, a chair already pulled out. Someone knew you would be tired. Someone saved you a place, and never asked to be noticed for it.',
+  'The house is quiet now. Rain is starting on the roof, slow and even, and nothing here is waiting to be answered. Every voice you heard today is kept, safe, in the order you left it.',
   '',
-  'It will keep. The lamp can burn low and the soup can cool, and neither will mind waiting. That is all of it. Thank you for reading — for every one of us, to the last line, with the same care.',
+  'It can wait until morning. Your shoes will still be by the door, the rain will still be falling, and the next voice will wait its turn.',
 ].join('\n');
 
 // The competition counts Unicode code points, not bytes or UTF-16 units.
